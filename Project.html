@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe Orange | Tempat Nongkrong Nyaman di Brebes</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav id="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-mug-hot"></i> Cafe Orange
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#about">Tentang Kami</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#reviews">Ulasan</a></li>
+            <li><a href="#contact">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>Tempat Nongkrong Nyaman di Brebes</h1>
+            <p class="rating"><i class="fa-solid fa-star"></i> 4.4 / 5 Rating Pelanggan</p>
+            <div class="hero-info">
+                <span><i class="fa-solid fa-wallet"></i> Rp25K - Rp50K</span>
+                <span><i class="fa-regular fa-clock"></i> Buka 11.00 WIB</span>
+                <span><i class="fa-solid fa-location-dot"></i> Brebes, Jateng</span>
+            </div>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">Lihat Menu</a>
+                <a href="#contact" class="btn btn-secondary">Pesan Sekarang</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="about-section">
+        <h2>Cerita Di Balik Cafe Orange</h2>
+        <p>Berawal dari kecintaan kami pada kopi dan suasana hangat, Cafe Orange didirikan untuk menjadi rumah kedua bagi masyarakat Brebes. Kami menyajikan perpaduan rasa autentik lokal dan gaya modern, menciptakan ruang di mana setiap tegukan bercerita dan setiap obrolan menjadi bermakna.</p>
+    </section>
+
+    <section id="menu" class="menu-section">
+        <h2>Menu Favorit Kami</h2>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Mie Godhog Jawa">
+                <div class="menu-info">
+                    <h3>Mie Godhog Jawa</h3>
+                    <p class="price">Rp 25.000</p>
+                    <p class="desc">Mie khas Jawa dengan kuah gurih dan bumbu tradisional yang menghangatkan.</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Ice Kopi Susu">
+                <div class="menu-info">
+                    <h3>Ice Kopi Susu Aren</h3>
+                    <p class="price">Rp 18.000</p>
+                    <p class="desc">Paduan espresso premium, susu segar, dan manisnya gula aren asli.</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1513104890d38-7c7f43dbbed0?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Pizza">
+                <div class="menu-info">
+                    <h3>Pizza Margeritha</h3>
+                    <p class="price">Rp 45.000</p>
+                    <p class="desc">Pizza tipis renyah dengan saus tomat segar dan keju mozzarella lumer.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" class="reviews-section">
+        <h2>Apa Kata Mereka?</h2>
+        <p class="overall-rating">⭐ 4.4 / 5 dari 171 Ulasan</p>
+        <div class="review-grid">
+            <div class="review-card">
+                <div class="user-info">
+                    <div class="avatar">A</div>
+                    <h4>Andi S.</h4>
+                </div>
+                <p>“Tempatnya estetik dan nyaman banget untuk nongkrong atau nugas.”</p>
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+            </div>
+            <div class="review-card">
+                <div class="user-info">
+                    <div class="avatar">B</div>
+                    <h4>Budi T.</h4>
+                </div>
+                <p>“Ice kopinya mantap! Pelayanan juga cukup baik dan cepat.”</p>
+                <div class="stars">⭐⭐⭐⭐</div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-grid">
+            <div class="footer-info">
+                <h3>Cafe Orange 🍊</h3>
+                <p><i class="fa-solid fa-location-dot"></i> Jl. Jenderal A. Yani No.61, Pesanggrahan, Brebes, Jawa Tengah 52252</p>
+                <p><i class="fa-regular fa-clock"></i> Buka: 11.00 WIB - Selesai</p>
+                <p><i class="fa-brands fa-whatsapp"></i> 0896-0102-0678</p>
+            </div>
+            <div class="footer-action">
+                <h3>Pemesanan Online</h3>
+                <p>Kini kami tersedia di aplikasi kesayangan Anda!</p>
+                <button class="btn btn-primary" onclick="orderGoFood()">Pesan via GoFood</button>
+                <br><br>
+                <a href="https://maps.google.com" target="_blank" class="btn btn-secondary">Lihat Rute Maps</a>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Cafe Orange Brebes. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
